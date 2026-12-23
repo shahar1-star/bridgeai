@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mentor Qualification Exam — BridgeAI</title>
-  <meta name="description" content="Apply to become a verified BridgeAI mentor. Complete our qualification exam to join our network of elite mentors." />
+  <title>Mentor Quiz — BridgeAI</title>
+  <meta name="description" content="A practice quiz for people who may want to mentor. It runs in your browser and nothing is sent." />
   <link rel="stylesheet" href="styles.css" />
   <style>
     .exam-page { max-width: 760px; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
@@ -63,7 +63,7 @@
     <div class="nav-inner">
       <a href="index.html" class="nav-logo" aria-label="BridgeAI home">Bridge<span>AI</span></a>
       <div class="nav-cta">
-        <a href="signup.html" class="btn btn-outline btn-sm">Back to Sign Up</a>
+        <a href="index.html" class="btn btn-outline btn-sm">Home</a>
       </div>
     </div>
   </nav>
@@ -72,9 +72,9 @@
     <!-- Intro screen -->
     <div id="screen-intro">
       <div class="exam-hero">
-        <div class="section-label">Mentor Application</div>
-        <h1>Mentor Qualification <span class="gradient-text">Exam</span></h1>
-        <p style="max-width:520px;margin:.75rem auto 0;font-size:1.05rem;">Demonstrate your expertise and commitment to mentorship. Only the top 8% of applicants are accepted — and it shows in our results.</p>
+        <div class="section-label">Mentor Quiz</div>
+        <h1>Would You Make a Good <span class="gradient-text">Mentor?</span></h1>
+        <p style="max-width:520px;margin:.75rem auto 0;font-size:1.05rem;">A practice quiz with technical and teaching questions. It is not an application, and mentor sign-up is not open yet.</p>
         <div class="exam-meta">
           <div class="exam-meta-item">⏱ Time limit: <strong>35 minutes</strong></div>
           <div class="exam-meta-item">❓ Questions: <strong>20</strong></div>
@@ -107,55 +107,10 @@
       </div>
 
       <div class="info-box">
-        <strong>Before you begin:</strong> Make sure you're in a quiet environment. The timer starts when you click "Start Exam." You can navigate between questions freely. All answers are saved automatically.
+        <strong>Before you begin:</strong> Make sure you're in a quiet environment. The timer starts when you click "Start Quiz." You can move between questions freely. Your answers stay in this page and are lost if you close or reload it.
       </div>
 
-      <div style="margin-bottom:1.5rem;">
-        <h3 style="margin-bottom:1rem;">Your details</h3>
-        <form id="intro-form" onsubmit="startExam(event)">
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem;">
-            <div class="form-group">
-              <label for="m-first">First name</label>
-              <input type="text" id="m-first" placeholder="First name" required autocomplete="given-name" />
-            </div>
-            <div class="form-group">
-              <label for="m-last">Last name</label>
-              <input type="text" id="m-last" placeholder="Last name" required autocomplete="family-name" />
-            </div>
-          </div>
-          <div class="form-group" style="margin-bottom:1rem;">
-            <label for="m-email">Email</label>
-            <input type="email" id="m-email" placeholder="you@example.com" required autocomplete="email" />
-          </div>
-          <div class="form-group" style="margin-bottom:1rem;">
-            <label for="m-expertise">Primary area of expertise</label>
-            <select id="m-expertise" required>
-              <option value="">Select your field…</option>
-              <option>Software Engineering</option>
-              <option>Machine Learning / AI</option>
-              <option>Data Science</option>
-              <option>Product Management</option>
-              <option>UI/UX Design</option>
-              <option>DevOps / Platform Engineering</option>
-              <option>Mobile Development</option>
-              <option>Cybersecurity</option>
-              <option>Startup &amp; Entrepreneurship</option>
-              <option>Other</option>
-            </select>
-          </div>
-          <div class="form-group" style="margin-bottom:1.5rem;">
-            <label for="m-years">Years of professional experience</label>
-            <select id="m-years" required>
-              <option value="">Select…</option>
-              <option>2–3 years</option>
-              <option>4–6 years</option>
-              <option>7–10 years</option>
-              <option>10+ years</option>
-            </select>
-          </div>
-          <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Start Exam &rarr;</button>
-        </form>
-      </div>
+      <button type="button" class="btn btn-primary btn-lg" style="width:100%;margin-bottom:1.5rem;" onclick="startExam(event)">Start Quiz &rarr;</button>
     </div>
 
     <!-- Exam screen -->
@@ -208,13 +163,13 @@
     // Section 0: Technical Knowledge
     { section: 0, type: 'mcq', q: 'What is the time complexity of a binary search on a sorted array of n elements?', opts: [
         { t: 'O(n)', d: 'Linear time' },
-        { t: 'O(log n)', d: 'Logarithmic time — correct' },
+        { t: 'O(log n)', d: 'Logarithmic time' },
         { t: 'O(n log n)', d: 'Log-linear time' },
         { t: 'O(1)', d: 'Constant time' }
       ], ans: 1 },
     { section: 0, type: 'mcq', q: 'In a REST API, which HTTP method is idempotent but NOT safe?', opts: [
         { t: 'GET', d: '' },
-        { t: 'DELETE', d: '' },
+        { t: 'PATCH', d: '' },
         { t: 'PUT', d: '' },
         { t: 'POST', d: '' }
       ], ans: 2 },
@@ -396,7 +351,7 @@
 
     card.innerHTML = html;
     document.getElementById('btn-prev').disabled = idx === 0;
-    document.getElementById('btn-next').textContent = idx === QUESTIONS.length - 1 ? 'Submit Exam ✓' : 'Next →';
+    document.getElementById('btn-next').textContent = idx === QUESTIONS.length - 1 ? 'Finish Quiz ✓' : 'Next →';
     document.getElementById('btn-flag').textContent = flagged.has(idx) ? '🏳 Unflag' : '🏁 Flag';
     updateDotNav();
     card.focus && card.focus();
@@ -466,10 +421,10 @@
     ring.style.setProperty('--pct', (pct / 100 * 360) + 'deg');
     ring.style.background = `conic-gradient(${passed ? 'var(--indigo)' : '#ef4444'} ${pct}%, var(--bg3) 0%)`;
 
-    document.getElementById('result-headline').textContent = passed ? '🎉 Congratulations — You Passed!' : 'Not quite there yet';
+    document.getElementById('result-headline').textContent = passed ? '🎉 Nice work, you passed' : 'Not quite there yet';
     document.getElementById('result-sub').textContent = passed
-      ? 'Your score of ' + pct + '% exceeds our 70% threshold. Welcome to the BridgeAI mentor network!'
-      : 'Your score was ' + pct + '%. You need 70% to pass. You\'re welcome to retake the exam after 7 days.';
+      ? 'Your score of ' + pct + '% on the multiple-choice questions reaches the 70% mark. This is practice only, and nothing was sent.'
+      : 'Your score was ' + pct + '% on the multiple-choice questions. Passing takes 70% and at least three quarters of the written answers. You can try again now.';
 
     document.getElementById('result-breakdown').innerHTML = `
       <div class="badge badge-${passed?'green':'indigo'}">MCQ score: ${correct}/${total}</div>
@@ -479,11 +434,11 @@
 
     const actions = document.getElementById('result-actions');
     if (passed) {
-      actions.innerHTML = `<a href="thankyou.html" class="btn btn-primary btn-lg">Continue to Dashboard →</a>`;
+      actions.innerHTML = `<a href="index.html" class="btn btn-primary btn-lg">Back to Home</a>`;
     } else {
       actions.innerHTML = `
         <a href="index.html" class="btn btn-outline">Back to Home</a>
-        <a href="mentor-exam.html" class="btn btn-primary">Retake in 7 Days</a>
+        <a href="mentor-exam.html" class="btn btn-primary">Try Again</a>
       `;
     }
   }

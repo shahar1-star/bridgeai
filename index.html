@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BridgeAI — AI-Powered Mentorship</title>
-  <meta name="description" content="BridgeAI connects ambitious learners with expert mentors through AI-powered matching. Bridge the gap between where you are and where you want to be." />
+  <meta name="description" content="BridgeAI is an early project for matching learners with mentors. This page shows the plan and what works today." />
   <link rel="stylesheet" href="styles.css" />
   <style>
     /* Hero */
@@ -22,16 +22,8 @@
     .hero h1 { max-width: 760px; margin: 0 auto 1.25rem; }
     .hero p { font-size: 1.15rem; max-width: 540px; margin: 0 auto 2.5rem; }
     .hero-cta { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-bottom: 3.5rem; }
-    .hero-stats { display: flex; flex-wrap: wrap; gap: 2rem; justify-content: center; }
-    .hero-stat strong { display: block; font-size: 1.75rem; font-weight: 700; font-family: 'Space Grotesk', sans-serif; background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-    .hero-stat span { font-size: .85rem; color: var(--muted); }
 
     /* Logos */
-    .logos { padding: 2.5rem 1.5rem; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-    .logos p { font-size: .82rem; text-transform: uppercase; letter-spacing: .1em; color: var(--faint); text-align: center; margin-bottom: 1.5rem; }
-    .logos-row { display: flex; flex-wrap: wrap; gap: 2rem 3.5rem; justify-content: center; align-items: center; }
-    .logo-item { color: var(--faint); font-family: 'Space Grotesk', sans-serif; font-size: 1.05rem; font-weight: 700; letter-spacing: .05em; transition: color .2s; }
-    .logo-item:hover { color: var(--muted); }
 
     /* How it works */
     .steps { counter-reset: step; }
@@ -53,16 +45,7 @@
     .mentor-tags { display: flex; flex-wrap: wrap; gap: .4rem; }
     .tag { background: var(--bg3); border: 1px solid var(--border); padding: .25rem .7rem; border-radius: 50px; font-size: .75rem; color: var(--muted); }
 
-    /* Testimonials */
-    .testimonial-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.75rem; }
-    .stars { color: #f59e0b; font-size: .9rem; margin-bottom: 1rem; letter-spacing: .1em; }
-    .quote { color: var(--text); font-size: .95rem; line-height: 1.7; margin-bottom: 1.25rem; font-style: italic; }
-    .reviewer { display: flex; align-items: center; gap: .75rem; }
-    .reviewer-avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--grad); display: flex; align-items: center; justify-content: center; font-weight: 700; color: #fff; font-size: .9rem; }
-    .reviewer-name { font-size: .9rem; font-weight: 600; color: var(--text); }
-    .reviewer-role { font-size: .8rem; color: var(--muted); }
-
-    /* CTA section */
+    /* CTA */
     .cta-section { text-align: center; }
     .cta-box { background: linear-gradient(135deg, rgba(99,102,241,.1), rgba(6,182,212,.06)); border: 1px solid var(--border2); border-radius: 24px; padding: 4rem 2rem; position: relative; overflow: hidden; }
     .cta-box::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 60% 80% at 50% 0%, rgba(99,102,241,.12), transparent); pointer-events: none; }
@@ -77,11 +60,10 @@
         <li><a href="#how-it-works">How It Works</a></li>
         <li><a href="#features">Features</a></li>
         <li><a href="#mentors">Mentors</a></li>
-        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#today">Where We Are</a></li>
       </ul>
       <div class="nav-cta">
-        <a href="signup.html" class="btn btn-outline btn-sm">Log In</a>
-        <a href="signup.html" class="btn btn-primary btn-sm">Get Started Free</a>
+        <a href="signup.html" class="btn btn-primary btn-sm">Early Access</a>
       </div>
       <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" onclick="toggleMenu(this)">
         <span></span><span></span><span></span>
@@ -94,8 +76,7 @@
         <li><a href="#mentors" style="display:block;padding:.6rem .75rem;border-radius:8px;text-decoration:none;color:var(--muted);font-size:.95rem;" onclick="toggleMenu(document.querySelector('.hamburger'))">Mentors</a></li>
       </ul>
       <div style="display:flex;flex-direction:column;gap:.5rem;">
-        <a href="signup.html" class="btn btn-outline">Log In</a>
-        <a href="signup.html" class="btn btn-primary">Get Started Free</a>
+        <a href="signup.html" class="btn btn-primary">Early Access</a>
       </div>
     </div>
   </nav>
@@ -106,34 +87,15 @@
     <div class="orb orb-purple orb-2"></div>
     <div class="orb orb-cyan orb-3"></div>
     <div style="position:relative;z-index:1;">
-      <div class="hero-badge"><span class="dot"></span> AI-Powered Mentorship Platform</div>
+      <div class="hero-badge"><span class="dot"></span> Early project, not open yet</div>
       <h1>Bridge the Gap to Your <span class="gradient-text">Dream Career</span></h1>
-      <p>Connect with world-class mentors, get AI-personalized guidance, and fast-track your growth in tech, AI, and beyond.</p>
+      <p>We are building a simple way to find a mentor in tech and AI who fits your goal. Here is the plan, and what already works.</p>
       <div class="hero-cta">
-        <a href="signup.html" class="btn btn-primary btn-lg">Start Learning Free</a>
-        <a href="mentor-exam.html" class="btn btn-outline btn-lg">Become a Mentor</a>
-      </div>
-      <div class="hero-stats">
-        <div class="hero-stat"><strong>12,000+</strong><span>Active Learners</span></div>
-        <div class="hero-stat"><strong>850+</strong><span>Expert Mentors</span></div>
-        <div class="hero-stat"><strong>94%</strong><span>Goal Achievement</span></div>
-        <div class="hero-stat"><strong>4.9★</strong><span>Average Rating</span></div>
+        <a href="signup.html" class="btn btn-primary btn-lg">Early Access</a>
+        <a href="mentor-exam.html" class="btn btn-outline btn-lg">Try the Mentor Quiz</a>
       </div>
     </div>
   </header>
-
-  <!-- Trusted by -->
-  <div class="logos">
-    <p>Trusted by learners from</p>
-    <div class="logos-row" aria-label="Companies learners have joined">
-      <span class="logo-item">Google</span>
-      <span class="logo-item">Stripe</span>
-      <span class="logo-item">OpenAI</span>
-      <span class="logo-item">Microsoft</span>
-      <span class="logo-item">Vercel</span>
-      <span class="logo-item">Figma</span>
-    </div>
-  </div>
 
   <!-- How it works -->
   <section id="how-it-works">
@@ -141,21 +103,21 @@
       <div class="text-center" style="margin-bottom:3rem;">
         <div class="section-label">How It Works</div>
         <h2 class="section-title">From Sign-Up to <span class="gradient-text">Breakthrough</span></h2>
-        <p class="section-sub" style="margin:0 auto;">Four simple steps to connect with the mentor who will change your trajectory.</p>
+        <p class="section-sub" style="margin:0 auto;">The plan, in four steps. None of this is open to users yet.</p>
       </div>
       <div style="max-width:640px; margin:0 auto;" class="steps">
         <div class="step">
           <div class="step-num"></div>
           <div class="step-body">
             <h3>Create Your Profile</h3>
-            <p>Tell us your goals, current skills, and where you want to go. Takes under 3 minutes.</p>
+            <p>Tell us your goals, current skills, and where you want to go.</p>
           </div>
         </div>
         <div class="step">
           <div class="step-num"></div>
           <div class="step-body">
             <h3>AI Matches You</h3>
-            <p>Our AI analyzes your profile and recommends the best-fit mentors from our vetted network.</p>
+            <p>AI reads your profile and suggests mentors who fit your goal.</p>
           </div>
         </div>
         <div class="step">
@@ -179,9 +141,9 @@
   <!-- Features -->
   <section id="features" style="background:var(--bg2);">
     <div class="container">
-      <div class="section-label">Features</div>
-      <h2 class="section-title">Everything You Need to <span class="gradient-text">Grow Faster</span></h2>
-      <p class="section-sub">Built for serious learners who want real results, not just another course.</p>
+      <div class="section-label">Planned Features</div>
+      <h2 class="section-title">What We Plan to Build to Help You <span class="gradient-text">Grow Faster</span></h2>
+      <p class="section-sub">These features are planned. They are not available today.</p>
       <div class="grid-3">
         <div class="card">
           <div class="card-icon">🤖</div>
@@ -196,12 +158,12 @@
         <div class="card">
           <div class="card-icon">📹</div>
           <h3>1-on-1 Video Sessions</h3>
-          <p>HD video calls with screen sharing, code collaboration, and session recordings you can rewatch.</p>
+          <p>Video calls with screen sharing, so you can work through a problem together.</p>
         </div>
         <div class="card">
           <div class="card-icon">💬</div>
           <h3>Async Feedback</h3>
-          <p>Submit your work and get detailed written or video feedback from your mentor within 24 hours.</p>
+          <p>Submit your work and get detailed written or video feedback from your mentor.</p>
         </div>
         <div class="card">
           <div class="card-icon">📊</div>
@@ -210,115 +172,64 @@
         </div>
         <div class="card">
           <div class="card-icon">🏆</div>
-          <h3>Verified Mentors</h3>
-          <p>Every mentor passes our rigorous exam and background check. Only the top 8% are accepted.</p>
+          <h3>Mentor Screening</h3>
+          <p>Mentors will answer a quiz and be reviewed before they join. You can try the quiz now.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Featured Mentors -->
+  <!-- Mentor fields -->
   <section id="mentors">
     <div class="container">
-      <div class="section-label">Expert Mentors</div>
-      <h2 class="section-title">Learn from the <span class="gradient-text">Best in the Field</span></h2>
-      <p class="section-sub">Our mentors are senior engineers, researchers, and founders from leading companies.</p>
+      <div class="section-label">Mentors</div>
+      <h2 class="section-title">The Fields We Want to <span class="gradient-text">Start With</span></h2>
+      <p class="section-sub">No mentors have joined yet. These are the first fields we are looking for.</p>
       <div class="grid-4" style="margin-bottom:2.5rem;">
         <div class="mentor-card">
           <div class="mentor-img">👩‍💻</div>
           <div class="mentor-info">
-            <h3>Sara Chen</h3>
-            <div class="role">Staff Engineer · Google</div>
-            <div class="mentor-tags">
-              <span class="tag">Machine Learning</span>
-              <span class="tag">Python</span>
-              <span class="tag">System Design</span>
-            </div>
+            <h3>Machine Learning</h3>
+            <div class="mentor-tags" style="margin-top:.6rem;"><span class="tag">Python</span><span class="tag">Models</span><span class="tag">Data</span></div>
           </div>
         </div>
         <div class="mentor-card">
           <div class="mentor-img">👨‍🔬</div>
           <div class="mentor-info">
-            <h3>James Park</h3>
-            <div class="role">AI Researcher · OpenAI</div>
-            <div class="mentor-tags">
-              <span class="tag">LLMs</span>
-              <span class="tag">PyTorch</span>
-              <span class="tag">NLP</span>
-            </div>
+            <h3>AI and Language Models</h3>
+            <div class="mentor-tags" style="margin-top:.6rem;"><span class="tag">LLMs</span><span class="tag">Prompting</span><span class="tag">NLP</span></div>
           </div>
         </div>
         <div class="mentor-card">
           <div class="mentor-img">👩‍🎨</div>
           <div class="mentor-info">
-            <h3>Maya Patel</h3>
-            <div class="role">Design Lead · Figma</div>
-            <div class="mentor-tags">
-              <span class="tag">UI/UX</span>
-              <span class="tag">Product Design</span>
-              <span class="tag">Figma</span>
-            </div>
+            <h3>Design</h3>
+            <div class="mentor-tags" style="margin-top:.6rem;"><span class="tag">UI/UX</span><span class="tag">Product Design</span><span class="tag">Figma</span></div>
           </div>
         </div>
         <div class="mentor-card">
           <div class="mentor-img">👨‍💼</div>
           <div class="mentor-info">
-            <h3>Alex Russo</h3>
-            <div class="role">Founder · YC Alumni</div>
-            <div class="mentor-tags">
-              <span class="tag">Startups</span>
-              <span class="tag">Fundraising</span>
-              <span class="tag">Product</span>
-            </div>
+            <h3>Starting a Product</h3>
+            <div class="mentor-tags" style="margin-top:.6rem;"><span class="tag">Startups</span><span class="tag">Product</span><span class="tag">First users</span></div>
           </div>
         </div>
       </div>
       <div class="text-center">
-        <a href="signup.html" class="btn btn-outline">Browse All 850+ Mentors &rarr;</a>
+        <a href="mentor-exam.html" class="btn btn-outline">Try the Mentor Quiz &rarr;</a>
       </div>
     </div>
   </section>
 
-  <!-- Testimonials -->
-  <section id="testimonials" style="background:var(--bg2);">
+  <!-- Status -->
+  <section id="today" style="background:var(--bg2);">
     <div class="container">
-      <div class="section-label">Testimonials</div>
-      <h2 class="section-title">Real Stories, <span class="gradient-text">Real Results</span></h2>
-      <p class="section-sub">Thousands of learners have transformed their careers with BridgeAI.</p>
+      <div class="section-label">Where We Are</div>
+      <h2 class="section-title">What Works <span class="gradient-text">Today</span></h2>
       <div class="grid-3">
-        <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
-          <p class="quote">"Within 3 months of working with my BridgeAI mentor, I landed a senior ML engineer role at a Series B startup. The AI-matched guidance was unlike anything I'd experienced."</p>
-          <div class="reviewer">
-            <div class="reviewer-avatar">DK</div>
-            <div>
-              <div class="reviewer-name">David Kim</div>
-              <div class="reviewer-role">ML Engineer · DataFlow AI</div>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
-          <p class="quote">"I went from zero coding knowledge to shipping my first SaaS in 6 months. My mentor knew exactly what I needed to focus on — no wasted time on irrelevant material."</p>
-          <div class="reviewer">
-            <div class="reviewer-avatar">LP</div>
-            <div>
-              <div class="reviewer-name">Lena Petrov</div>
-              <div class="reviewer-role">Founder · NoteStack</div>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
-          <p class="quote">"The personalized roadmap feature is brilliant. It breaks down a daunting goal into weekly action items. I've recommended BridgeAI to my entire team."</p>
-          <div class="reviewer">
-            <div class="reviewer-avatar">MA</div>
-            <div>
-              <div class="reviewer-name">Marcus Allen</div>
-              <div class="reviewer-role">Engineering Manager · Stripe</div>
-            </div>
-          </div>
-        </div>
+        <div class="card"><div class="card-icon">✅</div><h3>You can use now</h3><p>This site, and a 20-question mentor quiz that runs in your browser.</p></div>
+        <div class="card"><div class="card-icon">🔨</div><h3>Not built yet</h3><p>Accounts, AI matching, video sessions and payments.</p></div>
+        <div class="card"><div class="card-icon">💬</div><h3>What we need</h3><p>Honest feedback: is it clear what BridgeAI is for, and would you use it?</p></div>
       </div>
     </div>
   </section>
@@ -327,14 +238,13 @@
   <section class="cta-section">
     <div class="container">
       <div class="cta-box">
-        <div class="section-label" style="margin-bottom:1rem;">Get Started Today</div>
+        <div class="section-label" style="margin-bottom:1rem;">Next Step</div>
         <h2 style="margin-bottom:1rem;">Ready to <span class="gradient-text">Bridge the Gap?</span></h2>
-        <p style="max-width:460px;margin:0 auto 2rem;font-size:1.05rem;">Join thousands of learners who are already growing faster with personalized AI-matched mentorship.</p>
+        <p style="max-width:460px;margin:0 auto 2rem;font-size:1.05rem;">See what early access will mean, or try the mentor quiz now.</p>
         <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;">
-          <a href="signup.html" class="btn btn-primary btn-lg">Create Free Account</a>
-          <a href="mentor-exam.html" class="btn btn-outline btn-lg">Apply as Mentor</a>
+          <a href="signup.html" class="btn btn-primary btn-lg">Early Access</a>
+          <a href="mentor-exam.html" class="btn btn-outline btn-lg">Try the Mentor Quiz</a>
         </div>
-        <p style="margin-top:1.25rem;font-size:.85rem;">No credit card required &middot; Free plan forever</p>
       </div>
     </div>
   </section>
@@ -345,38 +255,29 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="nav-logo">Bridge<span>AI</span></a>
-          <p>AI-powered mentorship that bridges the gap between ambition and achievement.</p>
-          <div class="social-links" style="margin-top:1.25rem;">
-            <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
-            <a href="#" class="social-link" aria-label="LinkedIn">in</a>
-            <a href="#" class="social-link" aria-label="GitHub">⌥</a>
-          </div>
+          <p>An early project for matching learners with mentors.</p>
         </div>
         <div class="footer-col">
           <h4>Platform</h4>
           <ul>
             <li><a href="#how-it-works">How It Works</a></li>
             <li><a href="#features">Features</a></li>
-            <li><a href="#mentors">Browse Mentors</a></li>
-            <li><a href="signup.html">Sign Up</a></li>
+            <li><a href="#mentors">Mentor Fields</a></li>
+            <li><a href="signup.html">Early Access</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Mentors</h4>
           <ul>
-            <li><a href="mentor-exam.html">Apply as Mentor</a></li>
-            <li><a href="mentor-exam.html">Mentor Exam</a></li>
-            <li><a href="#">Mentor Guide</a></li>
-            <li><a href="#">Earnings</a></li>
+            <li><a href="mentor-exam.html">Mentor Quiz</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Legal</h4>
           <ul>
-            <li><a href="privacy.html">Privacy Policy</a></li>
-            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="terms.html">Terms</a></li>
             <li><a href="accessibility.html">Accessibility</a></li>
-            <li><a href="#">Cookie Policy</a></li>
           </ul>
         </div>
       </div>
