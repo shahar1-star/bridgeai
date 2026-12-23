@@ -45,7 +45,7 @@ main{padding:18px max(5vw,16px) 0;background:radial-gradient(circle,var(--dot) 9
 @media(max-width:640px){.stage{grid-template-columns:minmax(0,1fr);gap:0}.nana{max-height:215px}.say{margin-bottom:10px;font-size:17px}.scr{min-height:330px}.phone{margin-top:-6px;position:relative}}
 </style>
 <main><div class="in">
-<div class="top"><h1>Nana, No!</h1><button id="purse" aria-label="Coins, open the shop"><i></i><span id="coins"></span></button><div id="levels" role="group" aria-label="Levels"></div></div>
+<div class="top"><h1>Nana, No!</h1><a class="lang" href="he/" lang="he" hreflang="he">עברית</a><button id="purse" aria-label="Coins, open the shop"><i></i><span id="coins"></span></button><div id="levels" role="group" aria-label="Levels"></div></div>
 <div class="prog"><strong id="lname"></strong><div id="wool" role="img"></div><span id="cnt"></span></div>
 <div class="stage calm" id="stage">
 <div><div class="say" id="say" aria-live="polite"></div>
@@ -77,7 +77,7 @@ main{padding:18px max(5vw,16px) 0;background:radial-gradient(circle,var(--dot) 9
 @media(max-width:640px){#notes{grid-template-columns:minmax(0,1fr)}.note{min-height:0}}
 </style>
 <style>
-#purse{display:flex;align-items:center;gap:8px;min-height:48px;padding:4px 16px;margin-inline-start:auto;font:400 24px "Lilita One",Impact,sans-serif}#purse i{width:24px;height:24px;border-radius:50%;background:#ffd43b;border:4px double #a86f00}
+.lang{color:var(--ink);font-weight:800;min-height:48px;display:flex;align-items:center;padding:0 6px;margin-inline-start:auto}#purse{display:flex;align-items:center;gap:8px;min-height:48px;padding:4px 16px;font:400 24px "Lilita One",Impact,sans-serif}#purse i{width:24px;height:24px;border-radius:50%;background:#ffd43b;border:4px double #a86f00}
 .shop{background:var(--card);padding:32px max(5vw,16px) 40px}.shop h2{font-size:34px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:16px 0 26px}
 .it{border:3px solid var(--ink);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:6px}.it p{margin:0;font-size:15px;line-height:1.35}.it h3{font-size:21px}.it button{margin-top:auto;font-size:15px;padding:8px 10px;min-height:46px;background:var(--sun);color:#3a0c28;border-color:#3a0c28}button:disabled{opacity:.45;cursor:default}
 .pows{display:flex;flex-wrap:wrap;gap:8px}.pows:empty{display:none}.pows+.two{margin-top:0}.pow{font-size:15px;min-height:44px;padding:6px 14px;background:var(--teal);color:#fff;border-color:var(--teal)}.earn{font:400 22px "Lilita One",Impact,sans-serif;color:light-dark(#a34a00,#ffd43b)}.w{display:none}
